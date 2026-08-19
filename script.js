@@ -32,7 +32,7 @@ const controls = document.querySelectorAll(".controls button");
 const previousButton = controls[0];
 const nextButton = controls[2];
 
-const songItems = document.querySelectorAll(".song-item");
+
 
 
 function loadSong(index, autoPlay = false) {
@@ -103,18 +103,19 @@ previousButton.addEventListener("click", () => {
 
 
 // PLAYLIST
-songItems.forEach((button) => {
+const songList = document.querySelector(".song-list");
 
-    button.addEventListener("click", () => {
+songList.addEventListener("click", (event) => {
 
-        const index = Number(button.dataset.song);
+    const button = event.target.closest(".song-item");
 
-        loadSong(index, true);
+    if (!button) return;
 
-    });
+    const index = Number(button.dataset.song);
+
+    loadSong(index, true);
 
 });
-
 
 // PROGRESS BAR
 audio.addEventListener("timeupdate", () => {
