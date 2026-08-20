@@ -18,6 +18,11 @@ const songs = [
         title: "Kaamil",
         artist: "Kausar Munir",
         file: "songs/Kaamil Kausar Munir 320 Kbps.mp3"
+    },
+    {
+        title: "Tu Bin Bataye",
+        artist: "A.R. Rahman",
+        file: "songs/Tu Bin Bataye Rang De Basanti 320 Kbps.mp3"
     }
 ];
 
