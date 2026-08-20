@@ -13,6 +13,11 @@ const songs = [
         title: "Ae Ajnabee",
         artist: "Aditya Rikhari",
         file: "songs/Ae Ajnabee Coke Studio Bharat - djworld.mp3"
+    },
+    {
+        title: "Kaamil",
+        artist: "Kausar Munir",
+        file: "songs/Kaamil Kausar Munir 320 Kbps.mp3"
     }
 ];
 
